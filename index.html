@@ -1,0 +1,1955 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bisutería Rentable - Curso Completo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@700;900&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --pink: #e8516a;
+      --pink-light: #fce8eb;
+      --pink-dark: #c93a52;
+      --gold: #c9a84c;
+      --gold-light: #f5e9c8;
+      --text-dark: #1a1a2e;
+      --text-mid: #4a4a6a;
+      --text-light: #7a7a9a;
+      --bg: #fdf8f8;
+      --white: #ffffff;
+      --radius: 14px;
+      --shadow: 0 4px 24px rgba(232,81,106,0.10);
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    /* ── TOP BADGE ── */
+    .top-badge {
+      background: var(--pink);
+      color: #fff;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      padding: 8px 16px;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, #fff5f6 0%, #fff0f3 60%, #fce8eb 100%);
+      padding: 60px 24px 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+      min-height: 420px;
+    }
+
+    .hero-text { max-width: 500px; }
+
+    .hero-text h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.1;
+      margin-bottom: 18px;
+      color: var(--text-dark);
+    }
+
+    .hero-text h1 span { color: var(--pink); }
+
+    .hero-text p {
+      font-size: 16px;
+      color: var(--text-mid);
+      margin-bottom: 28px;
+      max-width: 420px;
+    }
+
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    .btn-primary {
+      background: var(--pink);
+      color: #fff;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 16px rgba(232,81,106,0.30);
+    }
+    .btn-primary:hover { background: var(--pink-dark); transform: translateY(-1px); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-dark);
+      border: 2px solid #d0d0e0;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--pink); color: var(--pink); }
+
+    .hero-image-wrap {
+      position: relative;
+      flex-shrink: 0;
+    }
+    .hero-image-wrap img {
+      width: clamp(240px, 38vw, 420px);
+      border-radius: 24px;
+      display: block;
+      object-fit: cover;
+      box-shadow: 0 16px 48px rgba(232,81,106,0.18);
+    }
+
+    .cert-badge {
+      position: absolute;
+      bottom: -16px;
+      right: -16px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+    .cert-badge .icon { font-size: 20px; }
+    .cert-badge .sub { font-weight: 400; color: var(--text-light); font-size: 11px; }
+
+    /* ── SECTIONS ── */
+    section { padding: 64px 24px; }
+
+    .section-title {
+      text-align: center;
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(24px, 4vw, 36px);
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      font-size: 15px;
+      color: var(--text-light);
+      max-width: 520px;
+      margin: 0 auto 44px;
+    }
+
+    /* ── WHAT YOU'LL LEARN ── */
+    .learn-grid {
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      flex-wrap: wrap;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .learn-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      flex: 1;
+      min-width: 220px;
+      max-width: 280px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--pink-light);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .learn-card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(232,81,106,0.15); }
+
+    .learn-card .icon-3d {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 22px;
+      position: relative;
+    }
+
+    .learn-card .icon-3d svg {
+      width: 44px;
+      height: 44px;
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.18));
+    }
+
+    /* Diamond icon */
+    .icon-diamond {
+      background: linear-gradient(145deg, #fce8eb 0%, #f9c5ce 40%, #e8516a 100%);
+      box-shadow:
+        4px 4px 0px #c93a52,
+        8px 8px 0px rgba(201,58,82,0.25),
+        inset 0 1px 0 rgba(255,255,255,0.6),
+        0 12px 32px rgba(232,81,106,0.35);
+    }
+    .icon-diamond::before {
+      content: '';
+      position: absolute;
+      top: 6px; left: 10px; right: 20px; height: 12px;
+      background: rgba(255,255,255,0.35);
+      border-radius: 6px;
+      transform: rotate(-8deg);
+      z-index: 3;
+    }
+
+    /* Box icon */
+    .icon-box {
+      background: linear-gradient(145deg, #f5e9c8 0%, #e8d48a 40%, #c9a84c 100%);
+      box-shadow:
+        4px 4px 0px #a8892e,
+        8px 8px 0px rgba(168,137,46,0.25),
+        inset 0 1px 0 rgba(255,255,255,0.6),
+        0 12px 32px rgba(201,168,76,0.35);
+    }
+    .icon-box::before {
+      content: '';
+      position: absolute;
+      top: 6px; left: 10px; right: 20px; height: 10px;
+      background: rgba(255,255,255,0.3);
+      border-radius: 5px;
+      transform: rotate(-6deg);
+      z-index: 3;
+    }
+
+    /* Medal icon */
+    .icon-medal {
+      background: linear-gradient(145deg, #e8f5e9 0%, #a5d6a7 40%, #388e3c 100%);
+      box-shadow:
+        4px 4px 0px #2e7d32,
+        8px 8px 0px rgba(46,125,50,0.25),
+        inset 0 1px 0 rgba(255,255,255,0.6),
+        0 12px 32px rgba(56,142,60,0.35);
+    }
+    .icon-medal::before {
+      content: '';
+      position: absolute;
+      top: 6px; left: 10px; right: 20px; height: 10px;
+      background: rgba(255,255,255,0.3);
+      border-radius: 5px;
+      transform: rotate(-6deg);
+      z-index: 3;
+    }
+
+    .learn-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-dark);
+    }
+
+    .learn-card p {
+      font-size: 13px;
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    /* ── MODELS GRID ── */
+    .models-section { background: #fff; }
+
+    .models-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 768px) {
+      .models-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .models-grid { grid-template-columns: 1fr; }
+    }
+
+    .model-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .model-card:hover { transform: translateY(-4px); box-shadow: 0 10px 36px rgba(232,81,106,0.18); }
+
+    .model-thumb {
+      position: relative;
+      background: linear-gradient(135deg, #f5e6ea, #fde8cc);
+      aspect-ratio: 16/10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .model-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .model-thumb .model-label {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(26,26,46,0.82);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      padding: 4px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+    }
+
+    .model-thumb .play-btn {
+      position: absolute;
+      width: 44px;
+      height: 44px;
+      background: var(--pink);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(232,81,106,0.4);
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .model-thumb .play-btn:hover { transform: scale(1.08); background: var(--pink-dark); }
+    .model-thumb .play-btn svg { fill: #fff; width: 18px; height: 18px; margin-left: 2px; }
+
+    /* placeholder when no image */
+    .model-thumb .placeholder-img {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--pink);
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+      padding: 12px;
+    }
+    .model-thumb .placeholder-img .big-icon { font-size: 48px; }
+
+    .model-info { padding: 16px 18px 18px; }
+
+    .model-info h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+
+    .model-info p {
+      font-size: 12px;
+      color: var(--text-light);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+
+    .btn-video {
+      width: 100%;
+      background: var(--pink-light);
+      color: var(--pink);
+      border: none;
+      padding: 11px 16px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn-video:hover { background: var(--pink); color: #fff; }
+
+    /* ── MODULES ── */
+    .modules-section { background: var(--bg); }
+
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 768px) {
+      .modules-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .modules-grid { grid-template-columns: 1fr; }
+    }
+
+    .module-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s;
+    }
+    .module-card:hover { transform: translateY(-3px); }
+
+    .module-thumb {
+      aspect-ratio: 16/9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 52px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .module-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .module-thumb .module-cover {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      text-align: center;
+      padding: 12px;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.3);
+    }
+    .module-thumb .module-cover .big { font-size: 40px; }
+    .module-thumb .module-cover span { font-size: 13px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; }
+    .module-thumb .module-cover p { font-size: 11px; font-weight: 500; opacity: 0.9; }
+
+    .bg-coral { background: linear-gradient(135deg, #e86a51, #d94f6a); }
+    .bg-teal  { background: linear-gradient(135deg, #38b2ac, #2d9da8); }
+    .bg-gold  { background: linear-gradient(135deg, #c9a84c, #e0b85c); }
+    .bg-purple{ background: linear-gradient(135deg, #8b5cf6, #a78bfa); }
+    .bg-green { background: linear-gradient(135deg, #22c55e, #16a34a); }
+
+    .module-info { padding: 16px 18px 20px; }
+
+    .module-info h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+
+    .module-info p {
+      font-size: 12px;
+      color: var(--text-light);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+
+    .btn-module {
+      width: 100%;
+      background: transparent;
+      color: var(--pink);
+      border: 2px solid var(--pink-light);
+      padding: 10px 16px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+    .btn-module:hover { background: var(--pink); color: #fff; border-color: var(--pink); }
+
+    /* ── CERTIFICATE ── */
+    .cert-section {
+      background: linear-gradient(135deg, #fff5f6, #fce8eb);
+      text-align: center;
+    }
+
+    .cert-badge-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--pink-light);
+      color: var(--pink);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    .cert-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      margin: 0 auto 40px;
+    }
+
+    .cert-features { text-align: left; max-width: 380px; }
+
+    .cert-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .cert-feature .check {
+      width: 22px;
+      height: 22px;
+      background: var(--pink);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .cert-feature .check svg { fill: #fff; width: 12px; height: 12px; }
+
+    .cert-feature-text strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 2px;
+    }
+    .cert-feature-text span {
+      font-size: 12px;
+      color: var(--text-light);
+    }
+
+    .cert-mock {
+      background: linear-gradient(135deg, #fff, #fdf5f5);
+      border-radius: 20px;
+      padding: 32px 40px;
+      box-shadow: 0 12px 48px rgba(232,81,106,0.15);
+      border: 2px solid var(--pink-light);
+      text-align: center;
+      min-width: 280px;
+      max-width: 340px;
+    }
+
+    .cert-mock .cert-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .cert-mock .cert-main {
+      font-family: 'Poppins', sans-serif;
+      font-size: 22px;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .cert-mock .cert-name {
+      font-family: 'Poppins', sans-serif;
+      font-size: 26px;
+      color: var(--pink);
+      font-style: italic;
+      margin-bottom: 10px;
+    }
+
+    .cert-mock .cert-desc {
+      font-size: 11px;
+      color: var(--text-light);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+
+    .cert-mock .cert-line {
+      width: 80px;
+      height: 2px;
+      background: var(--gold);
+      margin: 0 auto 10px;
+      border-radius: 2px;
+    }
+
+    .cert-mock .cert-sign {
+      font-size: 11px;
+      color: var(--text-light);
+    }
+
+    /* ── HOW TO GET CERT ── */
+    .how-cert {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--white);
+      border-radius: 16px;
+      padding: 28px 32px;
+      box-shadow: var(--shadow);
+      font-size: 14px;
+      color: var(--text-mid);
+      line-height: 1.7;
+      text-align: center;
+    }
+    .how-cert strong { color: var(--pink); }
+
+    .cert-ctas {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    /* ── FOOTER CTA ── */
+    .footer-cta {
+      background: var(--pink);
+      padding: 40px 24px;
+      text-align: center;
+    }
+    .footer-cta p {
+      color: rgba(255,255,255,0.9);
+      font-size: 14px;
+      margin-top: 12px;
+    }
+    .btn-white {
+      background: #fff;
+      color: var(--pink);
+      border: none;
+      padding: 14px 36px;
+      border-radius: 50px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    }
+    .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.18); }
+
+    /* ── UTILITIES ── */
+    .hero-demo {
+      margin-top: 28px;
+      width: 100%;
+    }
+    .hero-demo img {
+      width: 100%;
+      max-width: 480px;
+      border-radius: 20px;
+      box-shadow: 0 12px 40px rgba(232,81,106,0.18);
+      display: block;
+      object-fit: cover;
+      max-height: 320px;
+    }
+
+    .divider {
+      width: 48px;
+      height: 4px;
+      background: var(--pink);
+      border-radius: 2px;
+      margin: 0 auto 16px;
+    }
+
+    /* ── VIDEO MODAL ── */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-overlay.open { display: flex; }
+
+    .modal-box {
+      background: #000;
+      border-radius: 16px;
+      overflow: hidden;
+      width: 100%;
+      max-width: 860px;
+      position: relative;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.6);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 36px;
+      height: 36px;
+      background: rgba(255,255,255,0.15);
+      border: none;
+      border-radius: 50%;
+      color: #fff;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+    .modal-close:hover { background: rgba(255,255,255,0.3); }
+
+    .modal-video-wrap {
+      position: relative;
+      aspect-ratio: 16/9;
+      width: 100%;
+      background: #000;
+    }
+    .modal-video-wrap iframe,
+    .modal-video-wrap video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .modal-title {
+      padding: 14px 20px;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      background: #111;
+    }
+
+    /* ── MOBILE GLOBAL ── */
+    html { scroll-behavior: smooth; }
+    img  { max-width: 100%; height: auto; }
+
+    /* ── MOBILE BREAKPOINT ── */
+    @media (max-width: 640px) {
+
+      /* Hero */
+      .hero {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px 36px;
+        gap: 28px;
+        min-height: unset;
+      }
+      .hero-text { max-width: 100%; }
+      .hero-text h1 { font-size: clamp(26px, 8vw, 36px); }
+      .hero-text p  { font-size: 14px; max-width: 100%; margin-bottom: 22px; }
+
+      .hero-btns {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+      }
+      .btn-primary,
+      .btn-outline {
+        width: 100%;
+        justify-content: center;
+        padding: 15px 20px;
+        font-size: 15px;
+        min-height: 52px;
+      }
+
+      .hero-demo img {
+        max-height: none;
+        width: 100%;
+        border-radius: 16px;
+      }
+
+      .hero-image-wrap { display: none; }
+
+      /* Sections */
+      section { padding: 44px 16px; }
+
+      .section-title    { font-size: clamp(20px, 6vw, 28px); }
+      .section-subtitle { font-size: 13px; margin-bottom: 28px; }
+
+      /* Learn cards — stack vertically */
+      .learn-grid { gap: 16px; }
+      .learn-card {
+        min-width: 100%;
+        max-width: 100%;
+        padding: 24px 20px;
+      }
+
+      /* Models grid — 1 coluna no mobile (valor individual por video) */
+      .models-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .model-info { padding: 16px 18px 18px; }
+      .model-info h3 { font-size: 15px; }
+      .model-info p  { font-size: 13px; margin-bottom: 14px; }
+      .btn-video { font-size: 14px; padding: 13px 16px; min-height: 48px; }
+
+      /* Modules grid — 1 coluna no mobile */
+      .modules-grid { grid-template-columns: 1fr; gap: 16px; }
+
+      /* Certificate */
+      .cert-content { gap: 28px; }
+      .cert-mock {
+        width: 100%;
+        max-width: 100%;
+        padding: 24px 20px;
+      }
+      .cert-mock .cert-name { font-size: 20px; }
+      .cert-mock .cert-main { font-size: 18px; }
+
+      .how-cert { padding: 20px 16px; font-size: 13px; }
+
+      .cert-ctas {
+        flex-direction: column;
+        align-items: center;
+      }
+      .cert-ctas .btn-primary,
+      .cert-ctas .btn-outline {
+        width: 100%;
+        max-width: 320px;
+        justify-content: center;
+      }
+
+      /* Footer CTA */
+      .footer-cta { padding: 32px 20px; }
+      .btn-white  { width: 100%; justify-content: center; padding: 15px 20px; }
+      .footer-cta p { font-size: 13px; }
+    }
+
+    /* ── TABLET (641-900px) ── */
+    @media (min-width: 641px) and (max-width: 900px) {
+      .hero { padding: 48px 32px; gap: 32px; }
+      .models-grid  { grid-template-columns: repeat(2, 1fr); }
+      .modules-grid { grid-template-columns: repeat(2, 1fr); }
+      section { padding: 52px 32px; }
+    }
+
+    /* ── CALCULATOR MODAL ── */
+    .calc-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(26,26,46,0.72);
+      backdrop-filter: blur(6px);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .calc-overlay.open { display: flex; }
+
+    .calc-modal {
+      background: #fff;
+      border-radius: 24px;
+      width: 100%;
+      max-width: 500px;
+      max-height: 92vh;
+      overflow-y: auto;
+      box-shadow: 0 32px 80px rgba(26,26,46,0.35);
+      animation: calcIn 0.3s cubic-bezier(.34,1.56,.64,1);
+    }
+    @keyframes calcIn {
+      from { opacity:0; transform: scale(0.88) translateY(24px); }
+      to   { opacity:1; transform: scale(1) translateY(0); }
+    }
+
+    .calc-header {
+      background: linear-gradient(135deg, #e8516a 0%, #c93a52 100%);
+      padding: 28px 28px 22px;
+      border-radius: 24px 24px 0 0;
+      position: relative;
+    }
+    .calc-header h2 {
+      color: #fff;
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .calc-header p { color: rgba(255,255,255,0.82); font-size: 13px; }
+    .calc-close {
+      position: absolute;
+      top: 16px; right: 18px;
+      background: rgba(255,255,255,0.2);
+      border: none; color: #fff;
+      width: 32px; height: 32px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.15s;
+    }
+    .calc-close:hover { background: rgba(255,255,255,0.35); }
+
+    .calc-body { padding: 24px 28px; }
+
+    .calc-steps {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 24px;
+    }
+    .calc-step-dot {
+      flex: 1; height: 4px; border-radius: 4px;
+      background: #f0f0f0;
+      transition: background 0.3s;
+    }
+    .calc-step-dot.active { background: var(--pink); }
+
+    .calc-field { margin-bottom: 18px; }
+    .calc-field label {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 600;
+      color: var(--text-mid);
+      margin-bottom: 8px;
+    }
+    .calc-field label .lbl-icon {
+      width: 26px; height: 26px;
+      background: var(--pink-light);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 14px;
+    }
+    .calc-input-wrap {
+      display: flex;
+      align-items: center;
+      background: #fafafa;
+      border: 2px solid #f0f0f0;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: border-color 0.2s;
+    }
+    .calc-input-wrap:focus-within { border-color: var(--pink); background: #fff; }
+    .calc-currency {
+      padding: 0 12px;
+      font-size: 15px; font-weight: 700;
+      color: var(--pink);
+      background: var(--pink-light);
+      height: 48px;
+      display: flex; align-items: center;
+    }
+    .calc-input-wrap input {
+      flex: 1;
+      border: none; outline: none;
+      background: transparent;
+      padding: 0 14px;
+      font-size: 16px; font-weight: 600;
+      color: var(--text-dark);
+      height: 48px;
+      font-family: 'Poppins', sans-serif;
+    }
+    .calc-input-wrap input::-webkit-inner-spin-button { opacity: 0.4; }
+
+    .calc-hint {
+      font-size: 11px; color: var(--text-light);
+      margin-top: 5px; padding-left: 2px;
+    }
+
+    .calc-btn {
+      width: 100%;
+      padding: 15px;
+      background: linear-gradient(135deg, #e8516a, #c93a52);
+      color: #fff;
+      border: none;
+      border-radius: 14px;
+      font-size: 15px; font-weight: 700;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      box-shadow: 0 6px 20px rgba(232,81,106,0.4);
+      transition: transform 0.15s, box-shadow 0.15s;
+      margin-top: 6px;
+    }
+    .calc-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(232,81,106,0.5); }
+    .calc-btn:active { transform: translateY(0); }
+
+    /* Results */
+    .calc-results {
+      display: none;
+      margin-top: 22px;
+      animation: fadeUp 0.4s ease;
+    }
+    .calc-results.show { display: block; }
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(16px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+
+    .result-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .result-card {
+      padding: 14px 16px;
+      border-radius: 14px;
+      text-align: center;
+    }
+    .result-card.cost   { background: #fff3f4; border: 1.5px solid #fcd0d6; }
+    .result-card.revenue{ background: #f0f7ff; border: 1.5px solid #c8dffe; }
+    .result-card.profit { background: linear-gradient(135deg,#f0fdf4,#dcfce7); border: 1.5px solid #86efac; grid-column: 1/-1; }
+    .result-card .rc-label {
+      font-size: 11px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.5px; margin-bottom: 6px; opacity: 0.65;
+    }
+    .result-card .rc-value {
+      font-size: 22px; font-weight: 800; line-height: 1;
+    }
+    .result-card.cost   .rc-value { color: #e8516a; }
+    .result-card.revenue .rc-value { color: #2563eb; }
+    .result-card.profit .rc-value { color: #16a34a; font-size: 28px; }
+    .result-card .rc-sub {
+      font-size: 11px; opacity: 0.6; margin-top: 3px;
+    }
+
+    /* Profit meter */
+    .profit-meter { margin: 16px 0; }
+    .meter-label {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; font-weight: 600; color: var(--text-mid);
+      margin-bottom: 8px;
+    }
+    .meter-pct {
+      font-size: 18px; font-weight: 800; color: var(--text-dark);
+    }
+    .meter-bar-bg {
+      height: 14px;
+      background: #f0f0f0;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .meter-bar-fill {
+      height: 100%;
+      border-radius: 99px;
+      transition: width 0.8s cubic-bezier(.34,1.2,.64,1), background 0.4s;
+      width: 0%;
+    }
+
+    /* Rank badge */
+    .rank-badge {
+      display: flex; align-items: center; gap: 12px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      margin-top: 14px;
+      border: 2px solid transparent;
+      transition: all 0.4s;
+    }
+    .rank-icon { font-size: 32px; line-height: 1; }
+    .rank-text { font-size: 12px; color: var(--text-mid); line-height: 1.5; }
+    .rank-text strong { display: block; font-size: 15px; color: var(--text-dark); }
+
+    .rank-low    { background:#fff3f4; border-color:#fcd0d6; }
+    .rank-mid    { background:#fffbeb; border-color:#fde68a; }
+    .rank-good   { background:#f0fdf4; border-color:#86efac; }
+    .rank-great  { background:linear-gradient(135deg,#fdf4ff,#fce7ff); border-color:#d8b4fe; }
+
+    .calc-reset {
+      width: 100%; margin-top: 12px;
+      padding: 11px;
+      background: transparent;
+      border: 2px solid #f0f0f0;
+      border-radius: 12px;
+      font-size: 13px; font-weight: 600; color: var(--text-light);
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      transition: border-color 0.15s, color 0.15s;
+    }
+    .calc-reset:hover { border-color: var(--pink); color: var(--pink); }
+
+    @media (max-width: 480px) {
+      .calc-body { padding: 18px 18px; }
+      .result-cards { grid-template-columns: 1fr; }
+      .result-card.profit { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BADGE -->
+  <div class="top-badge">✨ Curso Completo Online — Bisutería Rentable</div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Crea Bisutería<br /><span>Rentable</span> desde<br />Casa</h1>
+      <p>Aprende técnicas profesionales para crear y vender bisutería artesanal. Modelos exclusivos, módulos complementarios y certificado de conclusión.</p>
+      <div class="hero-btns">
+        <a href="#modelos" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          Ver Modelos
+        </a>
+        <a href="#modulos" class="btn-outline">Entrar</a>
+      </div>
+
+      <div class="hero-demo">
+        <img
+          src="modelos/est1.jpg"
+          alt="Pulseras artesanales — demostración"
+          onerror="this.style.display='none'"
+        />
+      </div>
+    </div>
+
+  </section>
+
+  <!-- WHAT YOU'LL LEARN -->
+  <section>
+    <div class="divider"></div>
+    <h2 class="section-title">Lo Que Vas a Aprender</h2>
+    <p class="section-subtitle">Nuestro curso completo te ofrece todo lo que necesitas para convertirte en una experta en bisutería artesanal.</p>
+
+    <div class="learn-grid">
+      <div class="learn-card">
+        <div class="icon-3d icon-diamond">
+          <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="22,6 38,18 22,40 6,18" fill="url(#dg1)" stroke="rgba(255,255,255,0.5)" stroke-width="0.8"/>
+            <polygon points="22,6 38,18 22,22" fill="rgba(255,255,255,0.35)"/>
+            <polygon points="6,18 22,22 22,40" fill="rgba(0,0,0,0.1)"/>
+            <polygon points="6,18 22,6 22,18" fill="rgba(255,255,255,0.2)"/>
+            <line x1="6" y1="18" x2="38" y2="18" stroke="rgba(255,255,255,0.5)" stroke-width="0.8"/>
+            <defs>
+              <linearGradient id="dg1" x1="6" y1="6" x2="38" y2="40" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#fff" stop-opacity="0.9"/>
+                <stop offset="50%" stop-color="#f9a8b4"/>
+                <stop offset="100%" stop-color="#c93a52"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h3>Modelos Exclusivos</h3>
+        <p>Aprende a crear docenas de modelos exclusivos de bisutería, desde lo básico hasta lo avanzado, con video-aulas detalladas.</p>
+      </div>
+      <div class="learn-card">
+        <div class="icon-3d icon-box">
+          <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- top face -->
+            <polygon points="22,6 38,14 22,22 6,14" fill="url(#bg1)"/>
+            <!-- right face -->
+            <polygon points="38,14 38,30 22,38 22,22" fill="url(#bg2)"/>
+            <!-- left face -->
+            <polygon points="6,14 22,22 22,38 6,30" fill="url(#bg3)"/>
+            <!-- ribbon top -->
+            <line x1="22" y1="6" x2="22" y2="38" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+            <line x1="6" y1="14" x2="38" y2="14" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+            <defs>
+              <linearGradient id="bg1" x1="6" y1="6" x2="38" y2="22" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#fffde7"/>
+                <stop offset="100%" stop-color="#f0d060"/>
+              </linearGradient>
+              <linearGradient id="bg2" x1="22" y1="14" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#c9a84c"/>
+                <stop offset="100%" stop-color="#a8892e"/>
+              </linearGradient>
+              <linearGradient id="bg3" x1="6" y1="14" x2="22" y2="38" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#e0c060"/>
+                <stop offset="100%" stop-color="#8a6e20"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h3>Bônus Exclusivos</h3>
+        <p>Calculadora de lucro, estrategias de venta y contenidos exclusivos para impulsar tu negocio de bisutería.</p>
+      </div>
+      <div class="learn-card">
+        <div class="icon-3d icon-medal">
+          <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- ribbon left -->
+            <polygon points="15,6 20,6 22,16 17,18" fill="#e53935" opacity="0.9"/>
+            <!-- ribbon right -->
+            <polygon points="29,6 24,6 22,16 27,18" fill="#b71c1c" opacity="0.9"/>
+            <!-- medal shadow -->
+            <circle cx="23" cy="30" r="13" fill="rgba(0,0,0,0.12)"/>
+            <!-- medal body -->
+            <circle cx="22" cy="29" r="13" fill="url(#mg1)"/>
+            <!-- medal shine -->
+            <ellipse cx="18" cy="24" rx="5" ry="3" fill="rgba(255,255,255,0.3)" transform="rotate(-20,18,24)"/>
+            <!-- star -->
+            <polygon points="22,22 23.5,26.5 28,26.5 24.5,29 25.8,33.5 22,31 18.2,33.5 19.5,29 16,26.5 20.5,26.5" fill="rgba(255,255,255,0.85)"/>
+            <defs>
+              <radialGradient id="mg1" cx="38%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#a5d6a7"/>
+                <stop offset="50%" stop-color="#43a047"/>
+                <stop offset="100%" stop-color="#1b5e20"/>
+              </radialGradient>
+            </defs>
+          </svg>
+        </div>
+        <h3>Certificado Digital</h3>
+        <p>Recibe tu certificado digital de conclusión para validar y compartir tus nuevas habilidades.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODELS -->
+  <section class="models-section" id="modelos">
+    <div class="divider"></div>
+    <h2 class="section-title">Modelos de Bisutería</h2>
+    <p class="section-subtitle">Explora nuestra colección exclusiva de modelos. Cada modelo incluye video-aula paso a paso.</p>
+
+    <div class="models-grid">
+
+      <!-- MODEL 01 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1uhMgr9fQQhLZSRqAHFbc5ZiYVDXy-4Ey?usp=sharing', 'Pulsera Floral')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-01.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 01" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#fce8eb,#f8e0d0);">
+            <span class="big-icon">💍</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#c93a52;">MODELO 01</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">PULSERA FLORAL</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 01</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Pulsera Floral</h3>
+          <p>Pulsera delicada con diseño floral, perfecta para comenzar con la bisutería artesanal.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1uhMgr9fQQhLZSRqAHFbc5ZiYVDXy-4Ey?usp=sharing', 'Pulsera Floral')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 02 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1Nfu1_j2Qj7X49Zbw6Y4NZVYOk-vcnpdJ?usp=sharing', 'Pulsera Premium Fácil de Hacer')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-02.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 02" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#e8f5e9,#c8e6c9);">
+            <span class="big-icon">📿</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#2e7d32;">MODELO 02</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">PULSERA PREMIUM</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 02</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Pulsera Premium Fácil de Hacer</h3>
+          <p>Pulsera de acabado premium con técnica sencilla, ideal para vender a precios altos.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1Nfu1_j2Qj7X49Zbw6Y4NZVYOk-vcnpdJ?usp=sharing', 'Pulsera Premium Fácil de Hacer')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 03 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1H-VJ-KYUfj1qsIed0ANQseLRiP3InF6H?usp=sharing', 'Pulsera de Flores con Chaquiras')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-03.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 03" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#fff3e0,#ffe0b2);">
+            <span class="big-icon">🌸</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#e65100;">MODELO 03</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">PULSERA DE FLORES</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 03</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Pulsera de Flores con Chaquiras</h3>
+          <p>Diseño floral colorido con chaquiras, una pieza muy llamativa y fácil de vender.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1H-VJ-KYUfj1qsIed0ANQseLRiP3InF6H?usp=sharing', 'Pulsera de Flores con Chaquiras')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 04 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/16HWAHhbUkTgOzhKWK4YavVOK-_RmRzaE?usp=sharing', 'Pulsera Elegante y Tendencia del Momento')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-04.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 04" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#f3e5f5,#e1bee7);">
+            <span class="big-icon">✨</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#7b1fa2;">MODELO 04</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">PULSERA ELEGANTE</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 04</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Pulsera Elegante y Tendencia del Momento</h3>
+          <p>Diseño sofisticado con estética actual, perfecta para capturar la tendencia y destacar en ventas.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/16HWAHhbUkTgOzhKWK4YavVOK-_RmRzaE?usp=sharing', 'Pulsera Elegante y Tendencia del Momento')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 05 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1YxBc2pP6h_J9LmQV-3lpzW8vfWYp0xuI?usp=sharing', 'Pulsera Viral con Ojo Turco')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-05.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 05" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#e0f7fa,#b2ebf2);">
+            <span class="big-icon">🔮</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#006064;">MODELO 05</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">PULSERA OJO TURCO</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 05</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Pulsera Viral con Ojo Turco</h3>
+          <p>El amuleto más buscado en tendencia, ideal para vender rápido y con alta demanda.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1YxBc2pP6h_J9LmQV-3lpzW8vfWYp0xuI?usp=sharing', 'Pulsera Viral con Ojo Turco')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 06 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1rioeRc5julNW-6TnzM1ukM2frflSklNP?usp=sharing', 'Pulsera de Moño')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-06.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 06" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#fce4ec,#f8bbd9);">
+            <span class="big-icon">💠</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#880e4f;">MODELO 06</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">PULSERA DE MOÑO</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 06</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Pulsera de Moño</h3>
+          <p>Delicada y femenina, perfecta para regalar y vender en fechas especiales.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1rioeRc5julNW-6TnzM1ukM2frflSklNP?usp=sharing', 'Pulsera de Moño')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 07 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1LGe3IF0nrcxCEU74F7elbvhOygXW5SH7?usp=sharing', 'Choker Ajustable Viral')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-07.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 07" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#e8f5e9,#dcedc8);">
+            <span class="big-icon">🌿</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#33691e;">MODELO 07</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">CHOKER AJUSTABLE</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 07</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Choker Ajustable Viral</h3>
+          <p>Collar ras de cuello regulable, uno de los más virales en redes y con gran salida de ventas.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1LGe3IF0nrcxCEU74F7elbvhOygXW5SH7?usp=sharing', 'Choker Ajustable Viral')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 08 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1xBD_wNiS2YOtJ3dl2ksX-RASq4u-Tv9m?usp=sharing', 'Pulsera Hermosa de Macramé')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-08.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 08" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#fff8e1,#ffecb3);">
+            <span class="big-icon">🌟</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#f57f17;">MODELO 08</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">PULSERA MACRAMÉ</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 08</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Pulsera Hermosa de Macramé</h3>
+          <p>Tejido artesanal con acabado impecable, una pieza delicada que enamora a primera vista.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1xBD_wNiS2YOtJ3dl2ksX-RASq4u-Tv9m?usp=sharing', 'Pulsera Hermosa de Macramé')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 09 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1BxPjzh8duM5GJEqaJ6i-j2IHzi7h_li0?usp=sharing', 'Cómo Hacer Pulseras Infantiles')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-09.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 09" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#fbe9e7,#ffccbc);">
+            <span class="big-icon">🔴</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#bf360c;">MODELO 09</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">PULSERAS INFANTILES</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 09</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Cómo Hacer Pulseras Infantiles</h3>
+          <p>Coloridas y divertidas, perfectas para el público infantil y con altísima demanda en fechas especiales.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1BxPjzh8duM5GJEqaJ6i-j2IHzi7h_li0?usp=sharing', 'Cómo Hacer Pulseras Infantiles')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 10 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1WlhBAsdFN3SNi-6lDcvWeyxh1VFl8-_L?usp=sharing', 'Pulsera Navideña')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-10.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 10" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#37474f,#546e7a);">
+            <span class="big-icon">⚫</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#b0bec5;">MODELO 10</span>
+            <span style="font-size:13px;font-weight:700;color:#fff;">PULSERA NAVIDEÑA</span>
+            <span style="font-size:10px;color:#cfd8dc;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 10</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Pulsera Navideña</h3>
+          <p>Diseño festivo y colorido, ideal para vender en temporada navideña con alta demanda garantizada.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1WlhBAsdFN3SNi-6lDcvWeyxh1VFl8-_L?usp=sharing', 'Pulsera Navideña')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 11 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1QjRaGVrrNHYuodwjsnaJjfn5-ZDaqD_l?usp=sharing', 'Collar Personalizado para Perro')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-11.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 11" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#f9fbe7,#f0f4c3);">
+            <span class="big-icon">💛</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#827717;">MODELO 11</span>
+            <span style="font-size:13px;font-weight:700;color:#1a1a2e;">COLLAR PARA PERRO</span>
+            <span style="font-size:10px;color:#7a7a9a;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 11</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Collar Personalizado para Perro</h3>
+          <p>Nicho único y altamente rentable, perfecta para amantes de mascotas que buscan algo especial.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1QjRaGVrrNHYuodwjsnaJjfn5-ZDaqD_l?usp=sharing', 'Collar Personalizado para Perro')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+      <!-- MODEL 12 -->
+      <div class="model-card">
+        <div class="model-thumb" onclick="openVideo('https://drive.google.com/drive/folders/1ZUVFueiIVZPpNrZwO01kW7J6IMgfBYMG?usp=sharing', 'Pulsera Elegante de Flores Amarillas')" style="cursor:pointer;">
+          <img src="thumbnails/modelo-12.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Modelo 12" />
+          <div class="placeholder-img" style="display:none; background:linear-gradient(135deg,#212121,#37474f);">
+            <span class="big-icon">♟️</span>
+            <span style="font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#bdbdbd;">MODELO 12</span>
+            <span style="font-size:13px;font-weight:700;color:#fff;">FLORES AMARILLAS</span>
+            <span style="font-size:10px;color:#9e9e9e;">Paso a Paso en Video</span>
+          </div>
+          <span class="model-label">Modelo 12</span>
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="model-info">
+          <h3>Pulsera Elegante de Flores Amarillas</h3>
+          <p>Delicada y luminosa, con flores que aportan frescura y distinción, ideal para ventas en primavera y verano.</p>
+          <button onclick="openVideo('https://drive.google.com/drive/folders/1ZUVFueiIVZPpNrZwO01kW7J6IMgfBYMG?usp=sharing', 'Pulsera Elegante de Flores Amarillas')" class="btn-video">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Assistir Video
+          </button>
+        </div>
+      </div>
+
+    </div><!-- /models-grid -->
+  </section>
+
+  <!-- COMPLEMENTARY MODULES -->
+  <section class="modules-section" id="modulos">
+    <div class="divider"></div>
+    <h2 class="section-title">Módulos Bônus</h2>
+    <p class="section-subtitle">Contenidos extra para que te destagues aún más y tengas éxito con tu bisutería artesanal.</p>
+
+    <div class="modules-grid">
+
+      <!-- MODULE 1 — CALCULATOR -->
+      <div class="module-card">
+        <div class="module-thumb" onclick="openCalc()" style="cursor:pointer;">
+          <img src="modulos/calculadora.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Calculadora" />
+          <div class="module-cover" style="display:none; background:linear-gradient(135deg,#1a1a2e 0%,#2d1b4e 50%,#e8516a 100%); flex-direction:column; align-items:center; justify-content:center; gap:6px; padding:20px; position:relative; overflow:hidden;">
+            <span style="font-size:14px;font-weight:800;color:#fff;text-align:center;line-height:1.2;">Calculadora de Lucro</span>
+          </div>
+        </div>
+        <div class="module-info">
+          <h3>Calculadora de Lucro</h3>
+          <p>Calcula tu inversión, precio de venta ideal y cuánto puedes ganar por pieza y por lote — con sistema de ranking.</p>
+          <button onclick="openCalc()" class="btn-module" style="border:none;cursor:pointer;width:100%;text-align:center;">💰 Abrir Calculadora</button>
+        </div>
+      </div>
+
+      <!-- MODULE 2 -->
+      <div class="module-card">
+        <div class="module-thumb">
+          <img src="modulos/comovender.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Ventas" />
+          <div class="module-cover bg-teal" style="display:none;">
+            <span class="big">💰</span>
+            <span>GUÍA PRÁCTICA</span>
+            <span>VENDER BISUTERÍA</span>
+            <p>Estrategias paso a paso</p>
+          </div>
+        </div>
+        <div class="module-info">
+          <h3>Guía Práctica - Cómo Vender tus Primeras Bisuterías</h3>
+          <p>Aprende estrategias de venta: por dónde empezar, cómo fijar precios y cómo alcanzar más clientes rápidamente.</p>
+          <a href="https://drive.google.com/drive/folders/1isgA4j5KZdHMGn0G3hZ6OMmFkw7TaGb5?usp=sharing" target="_blank" class="btn-module">Acceder Módulo</a>
+        </div>
+      </div>
+
+      <!-- MODULE 4 -->
+      <div class="module-card">
+        <div class="module-thumb">
+          <img src="modulos/guiacalcular.png" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="Guia Calcular" />
+          <div class="module-cover bg-purple" style="display:none;">
+            <span class="big">🧮</span>
+            <span>CÓMO CALCULAR</span>
+            <span>TU LUCRO</span>
+            <p>Fijar precios correctamente</p>
+          </div>
+        </div>
+        <div class="module-info">
+          <h3>Guia Simple para Calcular tus Ganancias con Bisuteria</h3>
+          <p>Aprende a calcular correctamente tus precios y márgenes para maximizar tu rentabilidad siempre.</p>
+          <a href="https://drive.google.com/drive/folders/1IuvFWtFgHKC44t2GneogM6K1LqTXFZGO?usp=sharing" target="_blank" class="btn-module">Acceder Módulo</a>
+        </div>
+      </div>
+
+    </div><!-- /modules-grid -->
+  </section>
+
+  <!-- CERTIFICATE -->
+  <section class="cert-section" id="certificado">
+    <div class="cert-badge-top">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L15.09 7.26L22 8.27L17 13.14L18.18 20.02L12 16.77L5.82 20.02L7 13.14L2 8.27L8.91 7.26L12 1Z"/></svg>
+      Certificado Oficial
+    </div>
+    <h2 class="section-title">Certificado de Conclusión</h2>
+    <p class="section-subtitle">Completa el curso y recibe tu certificado digital de conclusión para validar tus habilidades.</p>
+
+    <div class="cert-content">
+      <div class="cert-features">
+        <div class="cert-feature">
+          <div class="check">
+            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          </div>
+          <div class="cert-feature-text">
+            <strong>Certificado Digital</strong>
+            <span>Recibe tu certificado digital descargable listo para compartir en redes y LinkedIn.</span>
+          </div>
+        </div>
+        <div class="cert-feature">
+          <div class="check">
+            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          </div>
+          <div class="cert-feature-text">
+            <strong>Validación Oficial</strong>
+            <span>Tu certificado tiene validación oficial que te acredita como especialista en bisutería.</span>
+          </div>
+        </div>
+        <div class="cert-feature">
+          <div class="check">
+            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          </div>
+          <div class="cert-feature-text">
+            <strong>Fácil Solicitud</strong>
+            <span>Solicita tu certificado de forma simple una vez que concluyas todas las aulas del curso.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CERTIFICATE PREVIEW -->
+      <div style="width:100%;max-width:480px;margin:24px auto 0;">
+
+        <!-- Name input -->
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;background:#fff;border:1.5px solid #e8d48a;border-radius:10px;padding:8px 14px;box-shadow:0 2px 10px rgba(201,168,76,0.12);">
+          <span style="font-size:16px;">✍️</span>
+          <input id="certNameInput" type="text" placeholder="Escribe tu nombre..."
+            oninput="document.getElementById('certNameDisplay').textContent = this.value || 'Tu Nombre'"
+            style="flex:1;border:none;outline:none;font-size:13px;font-family:'Poppins',sans-serif;color:#1a1a2e;background:transparent;" />
+        </div>
+
+        <!-- Certificate (horizontal / landscape) -->
+        <div id="certCard" style="position:relative;width:100%;aspect-ratio:1.414/1;background:#fff;border:8px solid #0d1b4b;overflow:hidden;box-shadow:0 10px 36px rgba(13,27,75,0.22);">
+
+          <!-- inner gold border -->
+          <div style="position:absolute;inset:6px;border:1.5px solid #c9a84c;pointer-events:none;z-index:5;"></div>
+
+          <!-- TOP ornament -->
+          <div style="position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:6;">
+            <svg width="70" height="10" viewBox="0 0 70 10"><path d="M0 5 Q17 1 35 5 Q53 9 70 5" stroke="#c9a84c" stroke-width="1" fill="none"/><circle cx="35" cy="5" r="2" fill="#c9a84c"/><path d="M29 5 L32 2 L35 5 L38 2 L41 5" stroke="#c9a84c" stroke-width="0.8" fill="none"/></svg>
+          </div>
+
+          <!-- BOTTOM ornament -->
+          <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);z-index:6;">
+            <svg width="70" height="10" viewBox="0 0 70 10"><path d="M0 5 Q17 9 35 5 Q53 1 70 5" stroke="#c9a84c" stroke-width="1" fill="none"/><circle cx="35" cy="5" r="2" fill="#c9a84c"/><path d="M29 5 L32 8 L35 5 L38 8 L41 5" stroke="#c9a84c" stroke-width="0.8" fill="none"/></svg>
+          </div>
+
+          <!-- MEDAL top-left -->
+          <div style="position:absolute;top:10px;left:12px;z-index:6;">
+            <svg width="44" height="50" viewBox="0 0 80 90">
+              <polygon points="28,58 36,58 36,90 28,80" fill="#b8960c"/>
+              <polygon points="44,58 52,58 52,80 44,90" fill="#d4af37"/>
+              <circle cx="40" cy="40" r="34" fill="url(#mG2)" filter="url(#mS2)"/>
+              <circle cx="40" cy="40" r="27" fill="url(#mI2)"/>
+              <polygon points="40,26 43.5,35.5 54,35.5 45.5,42 48.5,51.5 40,45.5 31.5,51.5 34.5,42 26,35.5 36.5,35.5" fill="rgba(255,255,255,0.85)"/>
+              <ellipse cx="33" cy="29" rx="6" ry="3" fill="rgba(255,255,255,0.3)" transform="rotate(-25,33,29)"/>
+              <defs>
+                <radialGradient id="mG2" cx="35%" cy="30%" r="70%"><stop offset="0%" stop-color="#f5e070"/><stop offset="40%" stop-color="#d4af37"/><stop offset="100%" stop-color="#8b6914"/></radialGradient>
+                <radialGradient id="mI2" cx="38%" cy="32%" r="65%"><stop offset="0%" stop-color="#f0d060"/><stop offset="100%" stop-color="#a07820"/></radialGradient>
+                <filter id="mS2"><feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="rgba(0,0,0,0.25)"/></filter>
+              </defs>
+            </svg>
+          </div>
+
+          <!-- WAVE top-right -->
+          <div style="position:absolute;top:0;right:0;z-index:4;">
+            <svg width="90" height="80" viewBox="0 0 90 80">
+              <path d="M90 0 Q68 12 80 38 Q92 60 62 80 L90 80 Z" fill="url(#wG1)"/>
+              <g fill="#c9a84c" opacity="0.35"><circle cx="74" cy="12" r="1.2"/><circle cx="82" cy="22" r="1"/><circle cx="70" cy="32" r="1.2"/><circle cx="80" cy="46" r="1"/><circle cx="68" cy="58" r="1.2"/><circle cx="78" cy="68" r="1"/></g>
+              <defs><linearGradient id="wG1" x1="90" y1="0" x2="55" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#d4af37"/><stop offset="100%" stop-color="#8b6914"/></linearGradient></defs>
+            </svg>
+          </div>
+
+          <!-- WAVE bottom-left -->
+          <div style="position:absolute;bottom:0;left:0;z-index:4;">
+            <svg width="90" height="80" viewBox="0 0 90 80">
+              <path d="M0 80 Q22 68 10 44 Q-2 20 28 0 L0 0 Z" fill="url(#wG2)"/>
+              <g fill="#c9a84c" opacity="0.35"><circle cx="16" cy="68" r="1.2"/><circle cx="8" cy="58" r="1"/><circle cx="20" cy="46" r="1.2"/><circle cx="10" cy="34" r="1"/><circle cx="22" cy="22" r="1.2"/><circle cx="12" cy="10" r="1"/></g>
+              <defs><linearGradient id="wG2" x1="0" y1="80" x2="35" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#d4af37"/><stop offset="100%" stop-color="#8b6914"/></linearGradient></defs>
+            </svg>
+          </div>
+
+          <!-- CERT CONTENT -->
+          <div style="position:relative;z-index:10;text-align:center;padding:18px 48px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;box-sizing:border-box;">
+            <div style="font-family:'Playfair Display',serif;font-size:clamp(20px,4vw,32px);font-weight:900;color:#0d1b4b;line-height:1;margin-bottom:6px;">Certificado</div>
+            <p style="font-family:'Playfair Display',serif;font-size:clamp(9px,1.2vw,11px);color:#3a4a7a;margin-bottom:6px;font-style:italic;">Este certificado acredita que</p>
+            <div id="certNameDisplay" style="font-family:'Great Vibes',cursive;font-size:clamp(22px,4vw,40px);color:#c9a84c;line-height:1.1;margin-bottom:3px;">Tu Nombre</div>
+            <div style="width:55%;height:1.5px;background:linear-gradient(90deg,transparent,#0d1b4b,transparent);margin:0 auto 8px;"></div>
+            <p style="font-family:'Playfair Display',serif;font-size:clamp(8px,1.1vw,10px);color:#0d1b4b;line-height:1.6;margin-bottom:10px;">ha completado con éxito el curso de <strong>Bisutería Rentable</strong>, demostrando compromiso<br>y dedicación notables en todas las actividades propuestas.</p>
+            <div style="width:130px;height:1px;background:#0d1b4b;margin:0 auto 4px;"></div>
+            <p style="font-family:'Playfair Display',serif;font-size:clamp(7px,1vw,9px);color:#3a4a7a;letter-spacing:0.4px;">Director(a) Responsáble</p>
+          </div>
+
+        </div>
+
+        <p style="text-align:center;font-size:11px;color:#7a7a9a;margin-top:10px;">
+          Escreva seu nome acima para personalizar · Disponível após concluir todas as aulas
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO MODAL -->
+  <div class="modal-overlay" id="videoModal" onclick="closeModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeVideoModal()">✕</button>
+      <div class="modal-video-wrap" id="modalVideoWrap"></div>
+      <div class="modal-title" id="modalTitle"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER CTA -->
+  <div class="footer-cta">
+    <a href="#modelos" class="btn-white">
+      🎯 Empezar el Curso Ahora
+    </a>
+    <p>Accede a todos los modelos, módulos y tu certificado en un solo lugar</p>
+  </div>
+
+  <!-- CALCULATOR MODAL -->
+  <div class="calc-overlay" id="calcOverlay" onclick="closeCalcOutside(event)">
+    <div class="calc-modal" id="calcModal">
+
+      <div class="calc-header">
+        <button class="calc-close" onclick="closeCalc()">✕</button>
+        <h2>💰 Calculadora de Lucro</h2>
+        <p>Descubre cuánto puedes ganar con tu bisutería</p>
+      </div>
+
+      <div class="calc-body">
+
+        <!-- Progress dots -->
+        <div class="calc-steps">
+          <div class="calc-step-dot active" id="dot1"></div>
+          <div class="calc-step-dot active" id="dot2"></div>
+          <div class="calc-step-dot" id="dot3"></div>
+        </div>
+
+        <!-- Input fields -->
+        <div class="calc-field">
+          <label>
+            <span class="lbl-icon">🧵</span>
+            Costo de materiales por pieza
+          </label>
+          <div class="calc-input-wrap">
+            <span class="calc-currency">$</span>
+            <input type="number" id="cCosto" min="0" step="0.01" placeholder="0.00" oninput="updateDots()" />
+          </div>
+          <div class="calc-hint">Hilo, piedras, argollas, cierres…</div>
+        </div>
+
+        <div class="calc-field">
+          <label>
+            <span class="lbl-icon">📦</span>
+            Cantidad de piezas a producir
+          </label>
+          <div class="calc-input-wrap">
+            <span class="calc-currency" style="font-size:13px;">uds</span>
+            <input type="number" id="cCantidad" min="1" step="1" placeholder="0" oninput="updateDots()" />
+          </div>
+          <div class="calc-hint">¿Cuántas piezas planeas hacer?</div>
+        </div>
+
+        <div class="calc-field">
+          <label>
+            <span class="lbl-icon">🏷️</span>
+            Precio de venta por pieza
+          </label>
+          <div class="calc-input-wrap">
+            <span class="calc-currency">$</span>
+            <input type="number" id="cPrecio" min="0" step="0.01" placeholder="0.00" oninput="updateDots()" />
+          </div>
+          <div class="calc-hint">¿Cuánto cobrarás por cada pieza?</div>
+        </div>
+
+        <button class="calc-btn" onclick="calcular()">
+          ✨ Calcular mi Ganancia
+        </button>
+
+        <!-- Results -->
+        <div class="calc-results" id="calcResults">
+
+          <div class="result-cards">
+            <div class="result-card cost">
+              <div class="rc-label">Inversión Total</div>
+              <div class="rc-value" id="rCosto">$0</div>
+              <div class="rc-sub">en materiales</div>
+            </div>
+            <div class="result-card revenue">
+              <div class="rc-label">Facturación</div>
+              <div class="rc-value" id="rReceita">$0</div>
+              <div class="rc-sub">ventas totales</div>
+            </div>
+            <div class="result-card profit">
+              <div class="rc-label">🎉 Tu Ganancia Neta</div>
+              <div class="rc-value" id="rLucro">$0</div>
+              <div class="rc-sub" id="rLucroPieza">$0 por pieza</div>
+            </div>
+          </div>
+
+          <!-- Profit meter -->
+          <div class="profit-meter">
+            <div class="meter-label">
+              <span>Margen de Ganancia</span>
+              <span class="meter-pct" id="rMargem">0%</span>
+            </div>
+            <div class="meter-bar-bg">
+              <div class="meter-bar-fill" id="meterFill"></div>
+            </div>
+          </div>
+
+          <!-- Rank badge -->
+          <div class="rank-badge" id="rankBadge">
+            <span class="rank-icon" id="rankIcon">🌱</span>
+            <div class="rank-text">
+              <strong id="rankTitle">—</strong>
+              <span id="rankDesc">—</span>
+            </div>
+          </div>
+
+          <button class="calc-reset" onclick="resetCalc()">↩ Calcular de nuevo</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openVideo(src, title) {
+      if (!src || src === '#') {
+        alert('⏳ Video aún no disponible.');
+        return;
+      }
+      window.open(src, '_blank');
+    }
+
+    /* ── CALCULATOR ── */
+    function openCalc() {
+      document.getElementById('calcOverlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeCalc() {
+      document.getElementById('calcOverlay').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    function closeCalcOutside(e) {
+      if (e.target === document.getElementById('calcOverlay')) closeCalc();
+    }
+
+    function updateDots() {
+      const c = parseFloat(document.getElementById('cCosto').value);
+      const q = parseFloat(document.getElementById('cCantidad').value);
+      const p = parseFloat(document.getElementById('cPrecio').value);
+      document.getElementById('dot1').classList.toggle('active', !isNaN(c) && c >= 0);
+      document.getElementById('dot2').classList.toggle('active', !isNaN(q) && q > 0);
+      document.getElementById('dot3').classList.toggle('active', !isNaN(p) && p > 0);
+    }
+
+    function fmt(n) {
+      return '$' + n.toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function animateValue(el, target, prefix, suffix, decimals) {
+      const start = 0, dur = 700, startTime = performance.now();
+      function step(now) {
+        const p = Math.min((now - startTime) / dur, 1);
+        const ease = 1 - Math.pow(1 - p, 3);
+        const val = start + (target - start) * ease;
+        el.textContent = prefix + val.toLocaleString('es-MX', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) + suffix;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+
+    function calcular() {
+      const costo   = parseFloat(document.getElementById('cCosto').value)    || 0;
+      const cantidad= parseFloat(document.getElementById('cCantidad').value) || 0;
+      const precio  = parseFloat(document.getElementById('cPrecio').value)   || 0;
+
+      if (cantidad <= 0 || precio <= 0) {
+        document.getElementById('cCantidad').focus();
+        return;
+      }
+
+      const costoTotal   = costo * cantidad;
+      const receita      = precio * cantidad;
+      const lucro        = receita - costoTotal;
+      const lucroUni     = lucro / cantidad;
+      const margem       = receita > 0 ? (lucro / receita) * 100 : 0;
+      const margemClamp  = Math.max(0, Math.min(100, margem));
+
+      // Animate numbers
+      const rCosto   = document.getElementById('rCosto');
+      const rReceita = document.getElementById('rReceita');
+      const rLucro   = document.getElementById('rLucro');
+      animateValue(rCosto,   costoTotal, '$', '', 2);
+      animateValue(rReceita, receita,    '$', '', 2);
+      animateValue(rLucro,   lucro,      '$', '', 2);
+      document.getElementById('rLucroPieza').textContent =
+        fmt(lucroUni) + ' por pieza';
+      animateValue(document.getElementById('rMargem'), margem, '', '%', 1);
+
+      // Meter color
+      const fill = document.getElementById('meterFill');
+      setTimeout(() => { fill.style.width = margemClamp + '%'; }, 80);
+      if (margem < 20)       fill.style.background = 'linear-gradient(90deg,#f87171,#ef4444)';
+      else if (margem < 40)  fill.style.background = 'linear-gradient(90deg,#fbbf24,#f59e0b)';
+      else if (margem < 65)  fill.style.background = 'linear-gradient(90deg,#34d399,#10b981)';
+      else                   fill.style.background = 'linear-gradient(90deg,#a78bfa,#8b5cf6)';
+
+      // Rank
+      const badge = document.getElementById('rankBadge');
+      const icon  = document.getElementById('rankIcon');
+      const title = document.getElementById('rankTitle');
+      const desc  = document.getElementById('rankDesc');
+      badge.className = 'rank-badge';
+      if (lucro <= 0) {
+        badge.classList.add('rank-low');
+        icon.textContent  = '⚠️';
+        title.textContent = 'Precio muy bajo';
+        desc.textContent  = 'Ajusta tu precio de venta para cubrir los costos y generar ganancia.';
+      } else if (margem < 20) {
+        badge.classList.add('rank-low');
+        icon.textContent  = '🌱';
+        title.textContent = 'Vendedora Iniciante';
+        desc.textContent  = 'Vas bien, pero puedes mejorar tu margen subiendo el precio o reduciendo costos.';
+      } else if (margem < 40) {
+        badge.classList.add('rank-mid');
+        icon.textContent  = '⭐';
+        title.textContent = 'Vendedora en Ascenso';
+        desc.textContent  = '¡Buen margen! Con más volumen tu negocio puede crecer mucho.';
+      } else if (margem < 65) {
+        badge.classList.add('rank-good');
+        icon.textContent  = '🏆';
+        title.textContent = 'Vendedora Profesional';
+        desc.textContent  = '¡Excelente! Tu negocio es rentable y tiene base sólida para escalar.';
+      } else {
+        badge.classList.add('rank-great');
+        icon.textContent  = '💎';
+        title.textContent = 'Experta en Bisutería';
+        desc.textContent  = '¡Increíble margen! Estás en el nivel de las mejores vendedoras del mercado.';
+      }
+
+      // Dot 3 active
+      document.getElementById('dot3').classList.add('active');
+
+      document.getElementById('calcResults').classList.add('show');
+      document.getElementById('calcResults').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function resetCalc() {
+      ['cCosto','cCantidad','cPrecio'].forEach(id => document.getElementById(id).value = '');
+      document.getElementById('calcResults').classList.remove('show');
+      document.getElementById('meterFill').style.width = '0%';
+      ['dot1','dot2','dot3'].forEach(id => document.getElementById(id).classList.remove('active'));
+      document.getElementById('dot1').classList.add('active');
+      document.getElementById('dot2').classList.add('active');
+    }
+
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCalc(); });
+  </script>
+</body>
+</html>
